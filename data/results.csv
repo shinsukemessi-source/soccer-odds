@@ -336,3 +336,17 @@ esp.copa_del_rey,2026-12-01 20:00,2026-12-02 05:00,CE Europa,Rayo Vallecano,4,4,
 esp.copa_del_rey,2026-12-01 20:00,2026-12-02 05:00,FC Cartagena,Elche,4,3,STATUS_FINAL_AET,AET
 esp.copa_del_rey,2026-12-01 20:00,2026-12-02 05:00,Gimnástica Torrelavega,Alavés,0,2,STATUS_FULL_TIME,FT
 esp.copa_del_rey,2026-12-01 20:00,2026-12-02 05:00,Numancia,Athletic Club,0,2,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-02 17:30,2026-12-03 02:30,Ceuta,Cádiz,1,2,STATUS_FINAL_AET,AET
+esp.1,2026-12-02 18:00,2026-12-03 03:00,Real Sociedad,Real Madrid,0,4,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-02 18:00,2026-12-03 03:00,Portugalete,Deportivo,2,3,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-02 18:00,2026-12-03 03:00,Sant Andreu,Eibar,3,0,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-02 19:00,2026-12-03 04:00,Almería,Granada,0,2,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-02 19:00,2026-12-03 04:00,CD Sabadell,Sporting Gijón,0,3,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-02 19:00,2026-12-03 04:00,Cultural Leonesa,Castellón,0,4,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-02 19:00,2026-12-03 04:00,Eldense,Tenerife,1,2,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-02 19:00,2026-12-03 04:00,Mirandés,Leganés,5,4,STATUS_FINAL_AET,AET
+esp.copa_del_rey,2026-12-02 19:00,2026-12-03 04:00,Zamora CF,Real Valladolid,1,0,STATUS_FINAL_AET,AET
+eng.1,2026-12-02 19:30,2026-12-03 04:30,Chelsea,Crystal Palace,2,1,STATUS_FULL_TIME,FT
+eng.1,2026-12-02 19:30,2026-12-03 04:30,Hull City,Nottingham Forest,1,1,STATUS_FULL_TIME,FT
+eng.1,2026-12-02 19:30,2026-12-03 04:30,Liverpool,Sunderland,2,1,STATUS_FULL_TIME,FT
+eng.1,2026-12-02 19:30,2026-12-03 04:30,Manchester City,Leeds United,2,0,STATUS_FULL_TIME,FT
