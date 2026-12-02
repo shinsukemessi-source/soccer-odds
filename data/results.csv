@@ -325,3 +325,14 @@ eng.1,2026-11-29 16:30,2026-11-30 01:30,Arsenal,Manchester City,2,2,STATUS_FULL_
 esp.1,2026-11-29 17:30,2026-11-30 02:30,Celta Vigo,Villarreal,1,2,STATUS_FULL_TIME,FT
 esp.1,2026-11-29 20:00,2026-11-30 05:00,Real Sociedad,Sevilla,2,4,STATUS_FULL_TIME,FT
 esp.1,2026-11-30 20:00,2026-12-01 05:00,Espanyol,Getafe,0,0,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-01 18:00,2026-12-02 03:00,Antequera CF,Levante,2,0,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-01 18:00,2026-12-02 03:00,Reus FC Reddis,Racing Santander,3,1,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-01 18:30,2026-12-02 03:30,Huesca,Girona,2,3,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-01 19:00,2026-12-02 04:00,Albacete,Las Palmas,2,1,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-01 19:00,2026-12-02 04:00,Ponferradina,FC Andorra,1,2,STATUS_FINAL_AET,AET
+eng.1,2026-12-01 20:00,2026-12-02 05:00,Coventry City,Ipswich Town,2,0,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-01 20:00,2026-12-02 05:00,CD Extremadura,Real Betis,1,3,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-01 20:00,2026-12-02 05:00,CE Europa,Rayo Vallecano,4,4,STATUS_FINAL_PEN,FT-Pens
+esp.copa_del_rey,2026-12-01 20:00,2026-12-02 05:00,FC Cartagena,Elche,4,3,STATUS_FINAL_AET,AET
+esp.copa_del_rey,2026-12-01 20:00,2026-12-02 05:00,Gimnástica Torrelavega,Alavés,0,2,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-01 20:00,2026-12-02 05:00,Numancia,Athletic Club,0,2,STATUS_FULL_TIME,FT
