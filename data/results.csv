@@ -1,9 +1,4 @@
 league,kick_utc,kick_jst,home,away,hs,as,status,detail
-esp.copa_del_rey,2026-10-04 14:00,2026-10-04 23:00,CD San José,Auriense Cented Academy,1,0,STATUS_FULL_TIME,FT
-esp.copa_del_rey,2026-10-04 14:00,2026-10-04 23:00,SD Noja,Ribadesella,1,1,STATUS_FULL_TIME,FT
-esp.copa_del_rey,2026-10-04 15:30,2026-10-05 00:30,Sporting de Alcázar,CP Talayuela,1,0,STATUS_FULL_TIME,FT
-esp.copa_del_rey,2026-10-04 16:00,2026-10-05 01:00,Atlético Melilla,Atlético Pinatarense,0,3,STATUS_FULL_TIME,FT
-esp.copa_del_rey,2026-10-04 16:00,2026-10-05 01:00,Tavernes de la Valldigna,Maracena,0,0,STATUS_FINAL_PEN,FT-Pens
 esp.1,2026-10-09 19:00,2026-10-10 04:00,Málaga,Espanyol,1,1,STATUS_FULL_TIME,FT
 eng.1,2026-10-10 11:30,2026-10-10 20:30,Arsenal,Leeds United,2,1,STATUS_FULL_TIME,FT
 eng.1,2026-10-10 14:00,2026-10-10 23:00,Aston Villa,Brentford,2,2,STATUS_FULL_TIME,FT
@@ -355,3 +350,10 @@ eng.1,2026-12-02 20:15,2026-12-03 05:15,Aston Villa,Everton,2,1,STATUS_FULL_TIME
 eng.1,2026-12-02 20:15,2026-12-03 05:15,Brentford,Arsenal,1,1,STATUS_FULL_TIME,FT
 eng.1,2026-12-02 20:15,2026-12-03 05:15,Newcastle United,Manchester United,2,1,STATUS_FULL_TIME,FT
 esp.1,2026-12-02 20:30,2026-12-03 05:30,Barcelona,Atlético Madrid,2,1,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-03 18:00,2026-12-04 03:00,Atlético Paso,Sevilla,1,8,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-03 18:00,2026-12-04 03:00,Real Ávila,Getafe,1,0,STATUS_FULL_TIME,FT
+eng.1,2026-12-03 20:00,2026-12-04 05:00,Tottenham Hotspur,Fulham,1,1,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-03 20:00,2026-12-04 05:00,Amorebieta,Osasuna,0,3,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-03 20:00,2026-12-04 05:00,Coria,Málaga,0,2,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-03 20:00,2026-12-04 05:00,Real Jaen CF,Valencia,0,2,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-03 20:00,2026-12-04 05:00,Real Zaragoza,Burgos,5,0,STATUS_FULL_TIME,FT
