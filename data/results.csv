@@ -369,10 +369,18 @@ eng.fa,2026-12-05 15:00,2026-12-06 00:00,Chesterfield,Cheltenham Town,3,1,STATUS
 eng.fa,2026-12-05 15:00,2026-12-06 00:00,Colchester United,Mansfield Town,0,1,STATUS_FULL_TIME,FT
 eng.fa,2026-12-05 15:00,2026-12-06 00:00,Exeter City,Stevenage,3,1,STATUS_FULL_TIME,FT
 eng.fa,2026-12-05 15:00,2026-12-06 00:00,Grimsby Town,Oldham Athletic,3,2,STATUS_FULL_TIME,FT
-eng.fa,2026-12-05 15:00,2026-12-06 00:00,Port Vale,Leyton Orient,2,2,STATUS_FULL_TIME,FT
+eng.fa,2026-12-05 15:00,2026-12-06 00:00,Port Vale,Leyton Orient,2,2,STATUS_FINAL_PEN,FT-Pens
 eng.fa,2026-12-05 15:00,2026-12-06 00:00,Reading,Stockport County,2,1,STATUS_FULL_TIME,FT
+eng.fa,2026-12-05 15:00,2026-12-06 00:00,Rochdale,Newport County,2,3,STATUS_FINAL_AET,AET
 eng.fa,2026-12-05 15:00,2026-12-06 00:00,Rotherham United,Bristol Rovers,3,0,STATUS_FULL_TIME,FT
 eng.fa,2026-12-05 15:00,2026-12-06 00:00,Shrewsbury Town,Burton Albion,3,2,STATUS_FULL_TIME,FT
 eng.fa,2026-12-05 15:00,2026-12-06 00:00,Wigan Athletic,Barnsley,2,1,STATUS_FULL_TIME,FT
 eng.fa,2026-12-05 15:00,2026-12-06 00:00,York City,Carlisle United,6,2,STATUS_FULL_TIME,FT
 esp.1,2026-12-05 15:15,2026-12-06 00:15,Rayo Vallecano,Levante,2,1,STATUS_FULL_TIME,FT
+eng.1,2026-12-05 16:35,2026-12-06 01:35,Manchester United,Coventry City,3,1,STATUS_FULL_TIME,FT
+eng.fa,2026-12-05 17:15,2026-12-06 02:15,Dover Athletic,Leicester City,0,5,STATUS_FULL_TIME,FT
+eng.1,2026-12-05 17:30,2026-12-06 02:30,Nottingham Forest,Brighton & Hove Albion,0,0,STATUS_FULL_TIME,FT
+esp.1,2026-12-05 17:30,2026-12-06 02:30,Villarreal,Real Sociedad,3,1,STATUS_FULL_TIME,FT
+eng.1,2026-12-05 20:00,2026-12-06 05:00,Brentford,Manchester City,1,1,STATUS_FULL_TIME,FT
+esp.1,2026-12-05 20:00,2026-12-06 05:00,Barcelona,Celta Vigo,4,1,STATUS_FULL_TIME,FT
+eng.fa,2026-12-05 20:00,2026-12-06 05:00,Barrow,Kidderminster Harriers,3,3,STATUS_FINAL_PEN,FT-Pens
