@@ -1,5 +1,4 @@
 league,kick_utc,kick_jst,home,away,hs,as,status,detail
-esp.1,2026-10-09 19:00,2026-10-10 04:00,Málaga,Espanyol,1,1,STATUS_FULL_TIME,FT
 eng.1,2026-10-10 11:30,2026-10-10 20:30,Arsenal,Leeds United,2,1,STATUS_FULL_TIME,FT
 eng.1,2026-10-10 14:00,2026-10-10 23:00,Aston Villa,Brentford,2,2,STATUS_FULL_TIME,FT
 eng.1,2026-10-10 14:00,2026-10-10 23:00,Chelsea,AFC Bournemouth,5,1,STATUS_FULL_TIME,FT
@@ -399,3 +398,10 @@ eng.fa,2026-12-07 19:30,2026-12-08 04:30,Guiseley,Notts County,2,4,STATUS_FULL_T
 esp.1,2026-12-07 20:00,2026-12-08 05:00,Sevilla,Málaga,6,1,STATUS_FULL_TIME,FT
 uefa.champions,2026-12-08 17:45,2026-12-09 02:45,Viking FK,Feyenoord Rotterdam,3,2,STATUS_FULL_TIME,FT
 uefa.champions,2026-12-08 17:45,2026-12-09 02:45,Villarreal,Sabah FK,4,2,STATUS_FULL_TIME,FT
+uefa.champions,2026-12-08 20:00,2026-12-09 05:00,AEK Athens,Galatasaray,3,3,STATUS_FULL_TIME,FT
+uefa.champions,2026-12-08 20:00,2026-12-09 05:00,AS Roma,Sporting CP,0,0,STATUS_FULL_TIME,FT
+uefa.champions,2026-12-08 20:00,2026-12-09 05:00,Aston Villa,Paris Saint-Germain,1,1,STATUS_FULL_TIME,FT
+uefa.champions,2026-12-08 20:00,2026-12-09 05:00,Barcelona,Manchester City,2,1,STATUS_FULL_TIME,FT
+uefa.champions,2026-12-08 20:00,2026-12-09 05:00,Bayern Munich,Slavia Prague,3,5,STATUS_FULL_TIME,FT
+uefa.champions,2026-12-08 20:00,2026-12-09 05:00,Manchester United,RB Leipzig,1,1,STATUS_FULL_TIME,FT
+uefa.champions,2026-12-08 20:00,2026-12-09 05:00,Napoli,Club Brugge,2,1,STATUS_FULL_TIME,FT
