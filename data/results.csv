@@ -1,13 +1,4 @@
 league,kick_utc,kick_jst,home,away,hs,as,status,detail
-eng.1,2026-10-10 11:30,2026-10-10 20:30,Arsenal,Leeds United,2,1,STATUS_FULL_TIME,FT
-eng.1,2026-10-10 14:00,2026-10-10 23:00,Aston Villa,Brentford,2,2,STATUS_FULL_TIME,FT
-eng.1,2026-10-10 14:00,2026-10-10 23:00,Chelsea,AFC Bournemouth,5,1,STATUS_FULL_TIME,FT
-eng.1,2026-10-10 14:00,2026-10-10 23:00,Ipswich Town,Fulham,2,1,STATUS_FULL_TIME,FT
-eng.1,2026-10-10 14:00,2026-10-10 23:00,Sunderland,Brighton & Hove Albion,0,2,STATUS_FULL_TIME,FT
-esp.1,2026-10-10 14:15,2026-10-10 23:15,Alavés,Atlético Madrid,1,2,STATUS_FULL_TIME,FT
-eng.1,2026-10-10 16:30,2026-10-11 01:30,Manchester United,Tottenham Hotspur,1,1,STATUS_FULL_TIME,FT
-esp.1,2026-10-10 16:30,2026-10-11 01:30,Barcelona,Getafe,3,0,STATUS_FULL_TIME,FT
-esp.1,2026-10-10 19:00,2026-10-11 04:00,Real Madrid,Villarreal,1,0,STATUS_FULL_TIME,FT
 esp.copa_del_rey,2026-10-11 11:00,2026-10-11 20:00,Atlético Unión Güímar,Sporting Hortaleza,3,3,STATUS_FINAL_AET,AET
 esp.1,2026-10-11 12:00,2026-10-11 21:00,Elche,Celta Vigo,0,0,STATUS_FULL_TIME,FT
 eng.1,2026-10-11 13:00,2026-10-11 22:00,Crystal Palace,Nottingham Forest,3,1,STATUS_FULL_TIME,FT
