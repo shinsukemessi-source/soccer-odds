@@ -1,6 +1,4 @@
 league,kick_utc,kick_jst,home,away,hs,as,status,detail
-eng.1,2026-10-12 19:00,2026-10-13 04:00,Coventry City,Newcastle United,4,1,STATUS_FULL_TIME,FT
-esp.1,2026-10-12 19:00,2026-10-13 04:00,Levante,Sevilla,3,3,STATUS_FULL_TIME,FT
 uefa.champions,2026-10-13 16:45,2026-10-14 01:45,Lens,Sporting CP,0,2,STATUS_FULL_TIME,FT
 uefa.champions,2026-10-13 16:45,2026-10-14 01:45,Sabah FK,Slavia Prague,2,0,STATUS_FULL_TIME,FT
 uefa.champions,2026-10-13 19:00,2026-10-14 04:00,Arsenal,Lille,3,0,STATUS_FULL_TIME,FT
@@ -397,3 +395,4 @@ uefa.champions,2026-12-09 20:00,2026-12-10 05:00,Lens,Bodo/Glimt,4,0,STATUS_FULL
 uefa.champions,2026-12-09 20:00,2026-12-10 05:00,Liverpool,FC Porto,1,2,STATUS_FULL_TIME,FT
 uefa.champions,2026-12-09 20:00,2026-12-10 05:00,PSV Eindhoven,Atlético Madrid,1,1,STATUS_FULL_TIME,FT
 uefa.champions,2026-12-09 20:00,2026-12-10 05:00,VfB Stuttgart,Lille,0,1,STATUS_FULL_TIME,FT
+esp.1,2026-12-11 20:00,2026-12-12 05:00,Elche,Sevilla,0,0,STATUS_FULL_TIME,FT
