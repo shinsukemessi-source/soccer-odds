@@ -1,13 +1,4 @@
 league,kick_utc,kick_jst,home,away,hs,as,status,detail
-uefa.champions,2026-10-13 16:45,2026-10-14 01:45,Lens,Sporting CP,0,2,STATUS_FULL_TIME,FT
-uefa.champions,2026-10-13 16:45,2026-10-14 01:45,Sabah FK,Slavia Prague,2,0,STATUS_FULL_TIME,FT
-uefa.champions,2026-10-13 19:00,2026-10-14 04:00,Arsenal,Lille,3,0,STATUS_FULL_TIME,FT
-uefa.champions,2026-10-13 19:00,2026-10-14 04:00,Atlético Madrid,Manchester United,2,0,STATUS_FULL_TIME,FT
-uefa.champions,2026-10-13 19:00,2026-10-14 04:00,Galatasaray,Barcelona,1,4,STATUS_FULL_TIME,FT
-uefa.champions,2026-10-13 19:00,2026-10-14 04:00,Internazionale,Club Brugge,3,4,STATUS_FULL_TIME,FT
-uefa.champions,2026-10-13 19:00,2026-10-14 04:00,RB Leipzig,PSV Eindhoven,1,0,STATUS_FULL_TIME,FT
-uefa.champions,2026-10-13 19:00,2026-10-14 04:00,Viking FK,Bayern Munich,3,3,STATUS_FULL_TIME,FT
-uefa.champions,2026-10-13 19:00,2026-10-14 04:00,Villarreal,Napoli,3,1,STATUS_FULL_TIME,FT
 uefa.champions,2026-10-14 16:45,2026-10-15 01:45,Feyenoord Rotterdam,Como,3,2,STATUS_FULL_TIME,FT
 uefa.champions,2026-10-14 16:45,2026-10-15 01:45,LASK Linz,Liverpool,3,6,STATUS_FULL_TIME,FT
 uefa.champions,2026-10-14 19:00,2026-10-15 04:00,AS Roma,Real Madrid,3,4,STATUS_FULL_TIME,FT
