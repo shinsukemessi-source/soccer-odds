@@ -1,5 +1,4 @@
 league,kick_utc,kick_jst,home,away,hs,as,status,detail
-esp.1,2026-10-16 19:00,2026-10-17 04:00,Deportivo,Levante,1,1,STATUS_FULL_TIME,FT
 eng.1,2026-10-17 11:30,2026-10-17 20:30,Everton,Chelsea,0,2,STATUS_FULL_TIME,FT
 esp.1,2026-10-17 12:00,2026-10-17 21:00,Espanyol,Atlético Madrid,0,1,STATUS_FULL_TIME,FT
 eng.1,2026-10-17 14:00,2026-10-17 23:00,Brentford,Liverpool,1,2,STATUS_FULL_TIME,FT
@@ -397,3 +396,9 @@ eng.1,2026-12-13 19:00,2026-12-14 04:00,Crystal Palace,Manchester United,2,1,STA
 esp.1,2026-12-13 20:00,2026-12-14 05:00,Real Madrid,Osasuna,5,0,STATUS_FULL_TIME,FT
 eng.1,2026-12-14 20:00,2026-12-15 05:00,Hull City,Tottenham Hotspur,2,0,STATUS_FULL_TIME,FT
 esp.1,2026-12-14 20:00,2026-12-15 05:00,Espanyol,Celta Vigo,1,1,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-15 18:00,2026-12-16 03:00,CE Europa,Málaga,1,0,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-15 18:00,2026-12-16 03:00,Zamora CF,Real Betis,0,3,STATUS_FULL_TIME,FT
+eng.league_cup,2026-12-15 20:00,2026-12-16 05:00,Manchester City,Bradford City,5,0,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-15 20:00,2026-12-16 05:00,Antequera CF,Villarreal,1,1,STATUS_FINAL_PEN,FT-Pens
+esp.copa_del_rey,2026-12-15 20:00,2026-12-16 05:00,FC Cartagena,Sevilla,1,1,STATUS_FINAL_PEN,FT-Pens
+esp.copa_del_rey,2026-12-15 20:00,2026-12-16 05:00,Real Zaragoza,Barcelona,0,3,STATUS_FULL_TIME,FT
