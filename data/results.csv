@@ -1,13 +1,4 @@
 league,kick_utc,kick_jst,home,away,hs,as,status,detail
-eng.1,2026-10-17 11:30,2026-10-17 20:30,Everton,Chelsea,0,2,STATUS_FULL_TIME,FT
-esp.1,2026-10-17 12:00,2026-10-17 21:00,Espanyol,Atlético Madrid,0,1,STATUS_FULL_TIME,FT
-eng.1,2026-10-17 14:00,2026-10-17 23:00,Brentford,Liverpool,1,2,STATUS_FULL_TIME,FT
-eng.1,2026-10-17 14:00,2026-10-17 23:00,Fulham,Hull City,1,0,STATUS_FULL_TIME,FT
-eng.1,2026-10-17 14:00,2026-10-17 23:00,Manchester City,Ipswich Town,3,2,STATUS_FULL_TIME,FT
-esp.1,2026-10-17 14:15,2026-10-17 23:15,Villarreal,Elche,0,0,STATUS_FULL_TIME,FT
-eng.1,2026-10-17 16:30,2026-10-18 01:30,Newcastle United,Aston Villa,0,1,STATUS_FULL_TIME,FT
-esp.1,2026-10-17 16:30,2026-10-18 01:30,Real Betis,Barcelona,2,5,STATUS_FULL_TIME,FT
-esp.1,2026-10-17 19:00,2026-10-18 04:00,Valencia,Athletic Club,0,0,STATUS_FULL_TIME,FT
 esp.1,2026-10-18 12:00,2026-10-18 21:00,Osasuna,Racing Santander,2,0,STATUS_FULL_TIME,FT
 eng.1,2026-10-18 13:00,2026-10-18 22:00,AFC Bournemouth,Sunderland,2,0,STATUS_FULL_TIME,FT
 eng.1,2026-10-18 13:00,2026-10-18 22:00,Brighton & Hove Albion,Crystal Palace,5,0,STATUS_FULL_TIME,FT
@@ -402,3 +393,12 @@ eng.league_cup,2026-12-15 20:00,2026-12-16 05:00,Manchester City,Bradford City,5
 esp.copa_del_rey,2026-12-15 20:00,2026-12-16 05:00,Antequera CF,Villarreal,1,1,STATUS_FINAL_PEN,FT-Pens
 esp.copa_del_rey,2026-12-15 20:00,2026-12-16 05:00,FC Cartagena,Sevilla,1,1,STATUS_FINAL_PEN,FT-Pens
 esp.copa_del_rey,2026-12-15 20:00,2026-12-16 05:00,Real Zaragoza,Barcelona,0,3,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-16 18:00,2026-12-17 03:00,Castellón,Albacete,3,1,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-16 18:00,2026-12-17 03:00,Girona,Alavés,0,3,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-16 18:00,2026-12-17 03:00,Reus FC Reddis,Real Sociedad,1,2,STATUS_FULL_TIME,FT
+eng.league_cup,2026-12-16 19:30,2026-12-17 04:30,Crystal Palace,Sunderland,1,0,STATUS_FULL_TIME,FT
+eng.league_cup,2026-12-16 20:00,2026-12-17 05:00,Liverpool,AFC Bournemouth,4,2,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-16 20:00,2026-12-17 05:00,Arosa,Atlético Madrid,0,5,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-16 20:00,2026-12-17 05:00,Mirandés,Deportivo,1,2,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-16 20:00,2026-12-17 05:00,Rayo Majadahonda,Osasuna,2,1,STATUS_FULL_TIME,FT
+esp.copa_del_rey,2026-12-16 20:00,2026-12-17 05:00,Sant Andreu,Valencia,1,2,STATUS_FULL_TIME,FT
