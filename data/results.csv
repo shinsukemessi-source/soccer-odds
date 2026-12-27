@@ -1,24 +1,4 @@
 league,kick_utc,kick_jst,home,away,hs,as,status,detail
-esp.copa_del_rey,2026-10-27 17:30,2026-10-28 02:30,CD Cuarte,Girona,0,2,STATUS_FULL_TIME,FT
-esp.copa_del_rey,2026-10-27 18:00,2026-10-28 03:00,Atlético Pinatarense,Elche,1,3,STATUS_FULL_TIME,FT
-esp.copa_del_rey,2026-10-27 18:00,2026-10-28 03:00,CF Calamocha,CE Europa,0,3,STATUS_FULL_TIME,FT
-esp.copa_del_rey,2026-10-27 18:00,2026-10-28 03:00,Sestao,Espanyol,4,3,STATUS_FINAL_AET,AET
-esp.copa_del_rey,2026-10-27 18:45,2026-10-28 03:45,UD Castellonense,Almería,1,2,STATUS_FINAL_AET,AET
-esp.copa_del_rey,2026-10-27 19:00,2026-10-28 04:00,Alcalá,Las Palmas,1,3,STATUS_FINAL_AET,AET
-esp.copa_del_rey,2026-10-27 19:00,2026-10-28 04:00,Atlético Tordesillas,Mirandés,3,3,STATUS_FINAL_PEN,FT-Pens
-esp.copa_del_rey,2026-10-27 19:00,2026-10-28 04:00,Ciudad De Lucena,Rayo Majadahonda,0,1,STATUS_FULL_TIME,FT
-esp.copa_del_rey,2026-10-27 19:00,2026-10-28 04:00,Gimnastica Segoviana,Cultural Leonesa,0,1,STATUS_FULL_TIME,FT
-esp.copa_del_rey,2026-10-27 19:00,2026-10-28 04:00,Llanera,Ponferradina,1,1,STATUS_FINAL_PEN,FT-Pens
-esp.copa_del_rey,2026-10-27 19:30,2026-10-28 04:30,Don Benito,CD Extremadura,2,4,STATUS_FINAL_AET,AET
-esp.copa_del_rey,2026-10-27 19:30,2026-10-28 04:30,Manresa,Sant Andreu,2,2,STATUS_FINAL_PEN,FT-Pens
-eng.league_cup,2026-10-27 19:45,2026-10-28 04:45,Bradford City,Peterborough United,2,0,STATUS_FULL_TIME,FT
-eng.league_cup,2026-10-27 20:00,2026-10-28 05:00,Fleetwood Town,Arsenal,1,1,STATUS_FINAL_PEN,FT-Pens
-esp.copa_del_rey,2026-10-27 20:00,2026-10-28 05:00,Arosa,Pontevedra,2,0,STATUS_FULL_TIME,FT
-esp.copa_del_rey,2026-10-27 20:00,2026-10-28 05:00,Atlético Paso,Córdoba,3,1,STATUS_FULL_TIME,FT
-esp.copa_del_rey,2026-10-27 20:00,2026-10-28 05:00,CD Tudelano,Real Zaragoza,0,4,STATUS_FULL_TIME,FT
-esp.copa_del_rey,2026-10-27 20:00,2026-10-28 05:00,Manacor,Villarreal,0,5,STATUS_FULL_TIME,FT
-esp.copa_del_rey,2026-10-27 20:00,2026-10-28 05:00,Recreativo Huelva,Rayo Vallecano,2,3,STATUS_FINAL_AET,AET
-esp.copa_del_rey,2026-10-27 20:00,2026-10-28 05:00,Sporting de Alcázar,Málaga,0,3,STATUS_FULL_TIME,FT
 eng.league_cup,2026-10-28 19:30,2026-10-29 04:30,Manchester City,Brighton & Hove Albion,2,2,STATUS_FINAL_PEN,FT-Pens
 eng.league_cup,2026-10-28 19:45,2026-10-29 04:45,AFC Bournemouth,Aston Villa,3,0,STATUS_FULL_TIME,FT
 eng.league_cup,2026-10-28 19:45,2026-10-29 04:45,Fulham,Crystal Palace,0,1,STATUS_FULL_TIME,FT
@@ -379,3 +359,9 @@ esp.1,2026-12-20 20:00,2026-12-21 05:00,Deportivo,Real Madrid,0,3,STATUS_FULL_TI
 eng.1,2026-12-21 20:00,2026-12-22 05:00,Chelsea,Aston Villa,0,2,STATUS_FULL_TIME,FT
 esp.1,2026-12-21 20:00,2026-12-22 05:00,Athletic Club,Real Betis,2,1,STATUS_FULL_TIME,FT
 eng.1,2026-12-26 12:30,2026-12-26 21:30,Aston Villa,Leeds United,2,0,STATUS_FULL_TIME,FT
+eng.1,2026-12-26 15:00,2026-12-27 00:00,Everton,Sunderland,0,2,STATUS_FULL_TIME,FT
+eng.1,2026-12-26 15:00,2026-12-27 00:00,Fulham,Brighton & Hove Albion,0,4,STATUS_FULL_TIME,FT
+eng.1,2026-12-26 15:00,2026-12-27 00:00,Ipswich Town,Brentford,0,0,STATUS_FULL_TIME,FT
+eng.1,2026-12-26 15:00,2026-12-27 00:00,Tottenham Hotspur,AFC Bournemouth,1,0,STATUS_FULL_TIME,FT
+eng.1,2026-12-26 17:30,2026-12-27 02:30,Hull City,Liverpool,1,1,STATUS_FULL_TIME,FT
+eng.1,2026-12-26 20:00,2026-12-27 05:00,Newcastle United,Manchester City,1,2,STATUS_FULL_TIME,FT
