@@ -1,6 +1,4 @@
 league,kick_utc,kick_jst,home,away,hs,as,status,detail
-eng.1,2026-11-02 20:00,2026-11-03 05:00,Newcastle United,Everton,0,1,STATUS_FULL_TIME,FT
-esp.1,2026-11-02 20:00,2026-11-03 05:00,Deportivo,Osasuna,2,1,STATUS_FULL_TIME,FT
 uefa.champions,2026-11-03 17:45,2026-11-04 02:45,Galatasaray,VfB Stuttgart,2,0,STATUS_FULL_TIME,FT
 uefa.champions,2026-11-03 17:45,2026-11-04 02:45,Shakhtar Donetsk,Sporting CP,0,1,STATUS_FULL_TIME,FT
 uefa.champions,2026-11-03 20:00,2026-11-04 05:00,Atlético Madrid,Bayern Munich,0,2,STATUS_FULL_TIME,FT
@@ -332,3 +330,4 @@ eng.1,2026-12-30 19:30,2026-12-31 04:30,Manchester United,Sunderland,2,0,STATUS_
 eng.1,2026-12-30 19:30,2026-12-31 04:30,Newcastle United,Nottingham Forest,2,2,STATUS_FULL_TIME,FT
 eng.1,2026-12-30 20:15,2026-12-31 05:15,Aston Villa,Liverpool,2,5,STATUS_FULL_TIME,FT
 eng.1,2026-12-30 20:15,2026-12-31 05:15,Ipswich Town,Chelsea,0,4,STATUS_FULL_TIME,FT
+eng.1,2027-01-01 20:00,2027-01-02 05:00,Leeds United,Everton,3,1,STATUS_FULL_TIME,FT
